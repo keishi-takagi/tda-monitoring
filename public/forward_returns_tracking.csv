@@ -95070,7 +95070,7 @@ signal_date,signal_category,signal_event,signal_ticker,horizon_d,target_date,sta
 2026-12-01,F1,RSI extreme (control),HYG,15,,pending,,,,,,,,
 2026-12-01,F1,RSI extreme (control),HYG,20,,pending,,,,,,,,
 2026-12-02,F1,RSI extreme (control),HYG,1,2026-12-03,ready,0.0,0.07999992370605469,0.04331095614367175,0.8855346700129552,-0.09387650809800085,0.14570955802453156,0.22999954223632812,0.0
-2026-12-02,F1,RSI extreme (control),HYG,5,,pending,,,,,,,,
+2026-12-02,F1,RSI extreme (control),HYG,5,2026-12-09,ready,0.013093811864517413,2.3500003814697266,-1.9096967803512443,-1.8866519286728,-1.6355557494788564,-0.6192517259759889,3.9300003051757812,-0.13900041580200195
 2026-12-02,F1,RSI extreme (control),HYG,10,,pending,,,,,,,,
 2026-12-02,F1,RSI extreme (control),HYG,15,,pending,,,,,,,,
 2026-12-02,F1,RSI extreme (control),HYG,20,,pending,,,,,,,,
