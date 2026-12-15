@@ -19014,3 +19014,4 @@ F1,RSI extreme (control),2,ticker=HYG rsi=27.4,2026-11-24,HYG
 F1,RSI extreme (control),2,ticker=HYG rsi=23.3,2026-11-30,HYG
 F1,RSI extreme (control),2,ticker=HYG rsi=27.5,2026-12-01,HYG
 F1,RSI extreme (control),2,ticker=HYG rsi=24.6,2026-12-02,HYG
+F2,Bollinger Band breach (control),2,ticker=SPY bb_z=-2.01,2026-12-15,SPY
